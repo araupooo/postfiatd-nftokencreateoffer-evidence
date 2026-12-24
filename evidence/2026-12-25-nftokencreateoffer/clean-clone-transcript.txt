@@ -1,0 +1,16 @@
+$ git clone pack12 clone-nftokencreateoffer
+$ cd clone-nftokencreateoffer && git rev-parse HEAD
+3cbe74a3ab657379eefd4c7c03f3fef63cc9d25b
+$ python3 evidence/2026-12-25-nftokencreateoffer/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 50/50 cases passed
+digest: 40238d235c2a43126de1f8e3387cb5c677b933d6486e98dd1355a826c66e7053
+$ cd evidence/2026-12-25-nftokencreateoffer && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
