@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type27_delegatable_required_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_sell_and_universal_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_other_bit_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_v1_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_v1_1_implies_v1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "gate_feature_checked_before_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_flags_fee_issuer_offsets",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount_fix_on",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount_fix_off_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_iou_only_xrp_token",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_iou_zero_sell",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_zero_sell_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_zero_buy_bad",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_expiration_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_sell_with_owner_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_buy_without_owner_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_buy_owner_is_account_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_buy_dest_fix_off_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_buy_dest_fix_on_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_dest_is_account_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_checked_before_expiration",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_before_token_lookup",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_token_not_found_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_iou_issuer_missing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_iou_issuer_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_same_issuer_line_exempt_mint_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_same_issuer_no_exempt_without_mint_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_create_trustlines_flag_skips_block",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_zero_or_xrp_skips_block",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_issuer_line_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_nontransferable_stranger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_nontransferable_issuer_and_minter_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_account_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_buy_unfunded_zero_and_negative",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_sell_skips_funds_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_buy_funds_source_by_fix_v1_2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_dest_missing_no_dst",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_dest_disallow_incoming",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_missing_or_disallow",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_unchecked_without_disallow_feature",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_enforce_v2_issuer_missing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_enforce_v2_self_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_enforce_v2_require_auth_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_enforce_v2_require_auth_unauthorized",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_enforce_v2_off_or_no_require_auth_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_reserve_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_offer_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_sell_offer_fields_and_dir",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_buy_offer_fields_and_dir",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "40238d235c2a43126de1f8e3387cb5c677b933d6486e98dd1355a826c66e7053",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
